@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.3](https://github.com/pi-contrib/pi-classify/compare/v0.2.2...v0.2.3) (2026-12-03)
+
+
+### Bug Fixes
+
+* rename package and repository references to pi-classify ([8366a3f](https://github.com/pi-contrib/pi-classify/commit/8366a3f550dcf734a63f1aca4579bc2b68cf025b))
+
 ## [0.2.2](https://github.com/pi-contrib/pi-classify/compare/v0.2.1...v0.2.2) (2026-11-28)
 
 
