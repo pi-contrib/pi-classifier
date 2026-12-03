@@ -1,6 +1,6 @@
 {
   "name": "@pi-contrib/pi-classify",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Missing classifier and decision models for Pi providers",
   "license": "MIT",
   "type": "module",
