@@ -1,14 +1,14 @@
-# Pi Classifier
+# Pi Classify
 
 > Classifier and decision models missing from Pi's built-in provider catalogs.
 
-[![CI](https://github.com/pi-contrib/pi-classifier/actions/workflows/ci.yml/badge.svg)](https://github.com/pi-contrib/pi-classifier/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/pi-contrib/pi-classifier)](https://github.com/pi-contrib/pi-classifier/releases/latest)
+[![CI](https://github.com/pi-contrib/pi-classify/actions/workflows/ci.yml/badge.svg)](https://github.com/pi-contrib/pi-classify/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/pi-contrib/pi-classify)](https://github.com/pi-contrib/pi-classify/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 ## What it adds
 
-Pi Classifier currently registers three **text-only classifiers** under `opencode-go-classifiers`, using a bundled text-only `typesafe-system-one` adapter (Pi's bundled module resolver does not expose the built-in adapter's subpath to extensions) against the OpenCode Go subscription's System One endpoint:
+Pi Classify currently registers three **text-only classifiers** under `opencode-go-classifiers`, using a bundled text-only `typesafe-system-one` adapter (Pi's bundled module resolver does not expose the built-in adapter's subpath to extensions) against the OpenCode Go subscription's System One endpoint:
 
 | ID | Context window |
 | --- | ---: |
@@ -26,13 +26,13 @@ These decision models are used by codemode and other consumers of Pi's model reg
 Install directly from GitHub (no npm registry login):
 
 ```sh
-pi install git:github.com/pi-contrib/pi-classifier
+pi install git:github.com/pi-contrib/pi-classify
 ```
 
 Or, after configuring npm authentication for `npm.pkg.github.com` and the `@pi-contrib` scope:
 
 ```sh
-pi install npm:@pi-contrib/pi-classifier
+pi install npm:@pi-contrib/pi-classify
 ```
 
 For reproducible installs, pin a GitHub release tag or package version. Restart Pi or run `/reload`.

@@ -1,10 +1,10 @@
 {
-  "name": "@pi-contrib/pi-classifier",
+  "name": "@pi-contrib/pi-classify",
   "version": "0.2.2",
   "description": "Missing classifier and decision models for Pi providers",
   "license": "MIT",
   "type": "module",
-  "repository": "https://github.com/pi-contrib/pi-classifier.git",
+  "repository": "https://github.com/pi-contrib/pi-classify.git",
   "keywords": [
     "pi-package",
     "classifier",
